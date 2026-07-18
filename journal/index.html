@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journal — Field Notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-mark">Field Notes</a>
+    <div class="nav-links">
+      <a href="/#gallery">Selected Work</a>
+      <a href="/journal/" class="active">Journal</a>
+      <a href="/clients/">Client Galleries</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero hero-banner">
+  <div class="hero-inner">
+    <span class="eyebrow index-mark">All entries</span>
+    <h1 style="font-size:clamp(2.4rem,5.6vw,3.6rem);">The Journal</h1>
+    <p class="lede">Process notes, gear thoughts, and the story behind a shot — posted as it happens.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:var(--measure);">
+    <div class="journal-list">
+      <a href="/journal/why-a-test-roll.html" class="j-row reveal">
+        <h4>Why I still shoot a test roll first</h4>
+        <span class="j-date">Jul 08, 2026</span>
+      </a>
+      <a href="#" class="j-row reveal">
+        <h4>Chasing blue hour on the Franklins</h4>
+        <span class="j-date">Jun 22, 2026</span>
+      </a>
+      <a href="#" class="j-row reveal">
+        <h4>Setting up a home darkroom, sort of</h4>
+        <span class="j-date">Jun 03, 2026</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="footer-inner">
+    <span class="footer-mark">Field Notes</span>
+    <span>El Paso, TX · hello@yourdomain.com</span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); }
+    });
+  }, {threshold:0.15});
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>

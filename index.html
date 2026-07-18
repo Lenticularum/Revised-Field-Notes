@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Field Notes — Photography &amp; Journal</title>
+<meta name="description" content="Photography and field notes from El Paso and the Borderplex.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-mark">Field Notes</a>
+    <div class="nav-links">
+      <a href="/#gallery">Selected Work</a>
+      <a href="/journal/">Journal</a>
+      <a href="/clients/">Client Galleries</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <span class="hero-spine">Field Notes — Vol. I</span>
+  <div class="hero-inner">
+    <span class="eyebrow index-mark">Photography &amp; field notes, El Paso and the Borderplex</span>
+    <h1>Shot on <em>location</em>,<br>written between takes.</h1>
+    <p class="lede">A running record of frames and the notes that came with them.</p>
+    <div class="hero-cta">
+      <a href="#gallery" class="link-quiet">Selected work</a>
+      <a href="/journal/" class="link-quiet">The journal</a>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="index-mark">I.</span>
+      <h2>Selected work</h2>
+      <p>Six frames from the latest set, arranged as they were meant to be seen — together.</p>
+    </div>
+
+    <div class="gallery-feature">
+      <div>
+        <div class="plate pg1 reveal"></div>
+        <div class="plate-cap"><span class="place">Sunland Park</span><span class="idx">No. 036</span></div>
+      </div>
+      <div class="gallery-side">
+        <div>
+          <div class="plate pg2 reveal"></div>
+          <div class="plate-cap"><span class="place">Downtown</span><span class="idx">No. 037</span></div>
+        </div>
+        <div>
+          <div class="plate pg3 reveal"></div>
+          <div class="plate-cap"><span class="place">Franklin Mtns</span><span class="idx">No. 038</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-row">
+      <div>
+        <div class="plate pg4 reveal"></div>
+        <div class="plate-cap"><span class="place">Studio</span><span class="idx">No. 039</span></div>
+      </div>
+      <div>
+        <div class="plate pg5 reveal"></div>
+        <div class="plate-cap"><span class="place">Rio Grande</span><span class="idx">No. 040</span></div>
+      </div>
+      <div>
+        <div class="plate pg6 reveal"></div>
+        <div class="plate-cap"><span class="place">Backyard</span><span class="idx">No. 041</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="index-mark">II.</span>
+      <h2>From the notebook</h2>
+      <p>Process notes, gear thoughts, and the story behind a shot.</p>
+    </div>
+
+    <div class="journal-feature reveal">
+      <div class="plate pg3"></div>
+      <div class="journal-feature-text">
+        <span class="index-mark">Jul 08, 2026</span>
+        <h3>Why I still shoot a test roll first</h3>
+        <p>A habit from film that turned out to matter just as much digitally — a short roll before anything that counts gets shot on a new setup.</p>
+        <a href="/journal/why-a-test-roll.html" class="link-quiet">Continue reading</a>
+      </div>
+    </div>
+
+    <div class="journal-list">
+      <a href="#" class="j-row reveal">
+        <h4>Chasing blue hour on the Franklins</h4>
+        <span class="j-date">Jun 22, 2026</span>
+      </a>
+      <a href="#" class="j-row reveal">
+        <h4>Setting up a home darkroom, sort of</h4>
+        <span class="j-date">Jun 03, 2026</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="client-section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="index-mark">III.</span>
+      <h2>Client galleries</h2>
+      <p>Private proofing, by invitation.</p>
+    </div>
+    <div class="private-panel reveal">
+      <svg class="lock-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="5" y="11" width="14" height="9" rx="1.4" stroke="#B9C2E8" stroke-width="1.3"/>
+        <path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="#B9C2E8" stroke-width="1.3"/>
+      </svg>
+      <div>
+        <h4>Session proofs</h4>
+        <p>Sent to each client after their shoot. Protected by Cloudflare Access — you'll receive a one-time code by email, nothing to remember.</p>
+        <a href="/clients/" class="link-quiet">Go to client galleries</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="footer-inner">
+    <span class="footer-mark">Field Notes</span>
+    <span>El Paso, TX · hello@yourdomain.com</span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); }
+    });
+  }, {threshold:0.15});
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
